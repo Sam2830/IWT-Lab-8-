@@ -1,0 +1,30 @@
+div{
+
+width: 80px;
+display:flex;
+border:1px solid white;
+box-sizing:border-box;
+background-color:green;
+color:black;
+padding:10px 10px;
+margin:0;
+}
+div:hover{
+background-color:white;
+border-color:black;
+color:red;
+cursor:pointer;
+font-weight:bold;
+}
+nav{
+display:flex;
+align-items:left;
+padding:0 50px;
+height:50px;
+}
+hero{
+
+}
+
+
+
